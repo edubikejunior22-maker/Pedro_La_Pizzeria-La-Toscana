@@ -4,7 +4,7 @@ using System.Drawing.Drawing2D;
 using System.Globalization;
 using System.Windows.Forms;
 
-namespace Pedro_Pizeria_La_toscana
+namespace Pedro_Pizzeria_La_toscana
 {
     public partial class Form1 : Form
     {
