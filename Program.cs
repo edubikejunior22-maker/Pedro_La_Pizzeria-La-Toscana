@@ -1,4 +1,4 @@
-namespace Pedro_Pizzeria_La_toscada
+namespace Pedro_Pizzeria_La_toscana
 {
     internal static class Program
     {
