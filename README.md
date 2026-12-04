@@ -38,6 +38,7 @@ Un resumen con subtotal, descuento, recargo y total a pagar en RD$ con dos decim
 
 <img width="951" height="967" alt="image" src="https://github.com/user-attachments/assets/6c4d5f0f-8414-4953-b766-e19f63bb0b96" />
 
+<img width="933" height="958" alt="image" src="https://github.com/user-attachments/assets/d4f95ca8-d3fe-4b63-aba2-000f7c167e0c" />
 
 
 
