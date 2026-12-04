@@ -60,9 +60,7 @@
             this.pnlResumen.SuspendLayout();
             this.pnlBotones.SuspendLayout();
             this.SuspendLayout();
-            //
-            // pnlEncabezado
-            //
+           
             this.pnlEncabezado.BackColor = System.Drawing.Color.FromArgb(112, 22, 38);
             this.pnlEncabezado.Controls.Add(this.lblTitulo);
             this.pnlEncabezado.Controls.Add(this.lblSubtitulo);
