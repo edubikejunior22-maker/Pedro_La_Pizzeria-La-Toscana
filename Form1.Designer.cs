@@ -1,4 +1,4 @@
-﻿namespace Pedro_Pizeria_La_toscana
+﻿namespace Pedro_Pizzeria_La_toscana
 {
     partial class Form1
     {
