@@ -1,13 +1,15 @@
 Pizzería La Toscana
 
-1. Datos del Estudiante y Asignatura
-
-Nombre: Pedro Yunior Edubique Hernández
-Matrícula: [2025-1422]
-Asignatura: Programación Básica
-Evaluación: Actividad individual (paneles y agrupamiento de controles)
-Profesor: Gamalier Reyes de Carmen
-
+## Datos del autor
+| Campo       | Detalles                            |
+|-------------|------------------------------------|
+| Nombre      | Pedro Yunior Edubike Hernandez|
+| Matrícula   | 2025-1422                          |
+| Materia     | Programación Básica                |
+| Sección     | ISW-122-2                          |
+| Profesor    | Gamalier Reyes De Carmen           |
+| Universidad | Universidad Central del Este (UCE) |
+  
   2. Descripción del Programa
 
 Aplicación de Windows Forms en C# para anotar los pedidos de la pizzería La Toscana y calcular el total a pagar.
