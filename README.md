@@ -1,19 +1,20 @@
-1.Pizzería La Toscana
-
-Estudiante: Pedro Yunior Edubique Hernández
-Matrícula: 2025-1422
+Pizzería La Toscana
+1. Datos del Estudiante y Asignatura
+Nombre: Pedro Yunior Edubique Hernández
+Matrícula: [2025-1422]
 Asignatura: Programación Básica
+Evaluación: Actividad individual (paneles y agrupamiento de controles)
 Profesor: Gamalier Reyes del Carmen
 
-2.Descripción
+  2. Descripción del Programa
 
 Aplicación de Windows Forms en C# para anotar los pedidos de la pizzería La Toscana y calcular el total a pagar.
 
-3.Entrada
+3. Datos de Entrada
 
 Nombre, teléfono, cantidad de pizzas (1 a 20), tamaño (Personal, Mediana o Familiar), ingredientes extra (queso, pepperoni, vegetales) y tipo de entrega (para llevar, a domicilio o en el local).
 
-4.Proceso
+4. Proceso
 
 Al presionar Calcular se valida que el nombre y el teléfono no estén vacíos y que haya un tamaño y una entrega seleccionados.
 
@@ -21,11 +22,11 @@ Subtotal = (tamaño + extras) × cantidad. Para llevar tiene 5 % de descuento y 
 
 Total = subtotal - descuento + recargo
 
-5.Salida
+5. Salida
 
 Un resumen con subtotal, descuento, recargo y total a pagar en RD$ con dos decimales.
 
-6.Capturas
+6. Capturas de Pantalla del Programa en Ejecución
 
 <img width="947" height="958" alt="image" src="https://github.com/user-attachments/assets/a8b10898-b24b-4e36-af9a-b7b535ddebe1" />
 
