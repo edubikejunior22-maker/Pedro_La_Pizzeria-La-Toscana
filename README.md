@@ -1,10 +1,12 @@
 Pizzería La Toscana
+
 1. Datos del Estudiante y Asignatura
+
 Nombre: Pedro Yunior Edubique Hernández
 Matrícula: [2025-1422]
 Asignatura: Programación Básica
 Evaluación: Actividad individual (paneles y agrupamiento de controles)
-Profesor: Gamalier Reyes del Carmen
+Profesor: Gamalier Reyes de Carmen
 
   2. Descripción del Programa
 
